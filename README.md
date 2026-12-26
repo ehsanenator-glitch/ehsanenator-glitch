@@ -11,6 +11,14 @@ I design and support the systems that keep organizations connected, from the Wi-
 
 My current focus is helping support managers spot missed follow-ups and recurring customer issues in call records.
 
+## Applied AI & automation
+
+I use AI tools to turn operational problems into testable workflows. For a support team, that starts with a question such as *Which calls need a human follow-up?* I define the inputs, design prompts for consistent output and check the results against real examples.
+
+- **Voice analytics · Early deployment** — I use call transcripts to explore customer intent and flag conversations for supervisor review.
+- **Local AI · Test environment** — I’ve set up Ollama on a Windows Server virtual machine to evaluate local language models for IT support.
+- **AI agents · Design** — I’m designing a Telegram assistant that turns voice notes into project updates, tasks and daily reports.
+
 ## Professional experience
 
 | Period (Solar Hijri) | Role and scope |
@@ -71,6 +79,14 @@ I work with HPE servers, VMware ESXi and vCenter. One backup environment uses Ve
 **معمار زیرساخت فناوری اطلاعات و مشاور شبکه و تلفن سازمانی | مشهد**
 
 بیش از دو دهه است در حوزه فناوری اطلاعات فعالیت می‌کنم. کارم طراحی و پشتیبانی شبکه، راه‌اندازی زیرساخت مجازی و برنامه‌ریزی برای بازیابی سرویس‌های سازمانی است.
+
+### مهارت‌های حرفه‌ای در کار با هوش مصنوعی
+
+برای حل مسائل عملیاتی، ورودی‌ها و خروجی مورد انتظار را مشخص می‌کنم، پرامپت می‌نویسم و پاسخ مدل را با نمونه‌های واقعی می‌سنجم. مثلاً در مرکز تماس، هدف این است که سرپرست بداند کدام مکالمه به پیگیری انسانی نیاز دارد.
+
+- **تحلیل مکالمات | اجرای اولیه** — بررسی متن تماس برای تشخیص هدف مشتری و شناسایی مکالماتی که به بازبینی سرپرست نیاز دارند.
+- **مدل‌های زبانی محلی | محیط آزمایشی** — راه‌اندازی Ollama روی ماشین مجازی ویندوز سرور برای ارزیابی کاربرد مدل‌های محلی در پشتیبانی فناوری اطلاعات.
+- **دستیارهای هوشمند | در حال طراحی** — طراحی دستیار تلگرامی برای تبدیل پیام صوتی به گزارش پیشرفت پروژه، فهرست کارها و گزارش روزانه.
 
 ### سوابق حرفه‌ای
 
