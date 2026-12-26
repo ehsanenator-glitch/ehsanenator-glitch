@@ -1,3 +1,5 @@
+![EHA — Fiber optics and data center infrastructure](https://raw.githubusercontent.com/ehsanenator-glitch/ehsanenator-glitch/main/banner.png)
+
 # Seyed Ehsan Hosseini Attar
 
 **IT Infrastructure Architect · Network & Voice Systems · Applied AI**
